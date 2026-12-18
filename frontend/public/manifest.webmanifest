@@ -1,0 +1,17 @@
+{
+  "name": "JanVaani AI — Public Services Voice Assistant",
+  "short_name": "JanVaani AI",
+  "description": "Multilingual voice assistant for Indian public services.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05071a",
+  "theme_color": "#05071a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "version": "1.0",
+  "last_reviewed": "2026-12",
+  "languages": [
+    { "code": "en", "name": "English", "native": "English", "bcp47": "en-IN" },
+    { "code": "kn", "name": "Kannada", "native": "ಕನ್ನಡ", "bcp47": "kn-IN" },
+    { "code": "hi", "name": "Hindi", "native": "हिन्दी", "bcp47": "hi-IN" },
+    { "code": "ta", "name": "Tamil", "native": "தமிழ்", "bcp47": "ta-IN" },
+    { "code": "te", "name": "Telugu", "native": "తెలుగు", "bcp47": "te-IN" },
+    { "code": "ml", "name": "Malayalam", "native": "മലയാളം", "bcp47": "ml-IN" }
+  ],
+  "services": [
+    {
+      "id": "aadhaar",
+      "icon": "fingerprint",
+      "accent": "#3b82f6",
+      "order": 1,
+      "popular": true,
+      "official_name": "Unique Identification Authority of India (UIDAI)",
+      "official_url": "https://uidai.gov.in/",
+      "keywords": ["aadhaar", "aadhar", "adhar", "adhaar", "uidai", "uid", "आधार", "ಆಧಾರ್", "ಆಧಾರ", "ஆதார்", "ఆధార్", "ആധാർ"]
+    },
+    {
+      "id": "pan",
+      "icon": "credit-card",
+      "accent": "#8b5cf6",
+      "order": 2,
+      "popular": true,
+      "official_name": "Income Tax Department / Protean & UTIITSL",
+      "official_url": "https://www.incometax.gov.in/iec/foportal/",
+      "keywords": ["pan card", "pan", "permanent account number", "पैन कार्ड", "पैन", "ಪ್ಯಾನ್ ಕಾರ್ಡ್", "ಪ್ಯಾನ್", "பான் கார்டு", "பான்", "పాన్ కార్డు", "పాన్", "പാൻ കാർഡ്", "പാൻ"]
+    },
+    {
+      "id": "passport",
+      "icon": "book-user",
+      "accent": "#0ea5e9",
+      "order": 3,
+      "popular": true,
+      "official_name": "Ministry of External Affairs — Passport Seva",
+      "official_url": "https://www.passportindia.gov.in/",
+      "keywords": ["passport", "passport seva", "पासपोर्ट", "ಪಾಸ್‌ಪೋರ್ಟ್", "ಪಾಸ್ಪೋರ್ಟ್", "கடவுச்சீட்டு", "பாஸ்போர்ட்", "పాస్‌పోర్ట్", "పాస్‌పోర్టు", "പാസ്പോർട്ട്"]
+    },
+    {
+      "id": "civil-registration",
+      "icon": "file-badge",
+      "accent": "#14b8a6",
+      "order": 4,
+      "popular": true,
+      "official_name": "Registrar General of India — Civil Registration System",
+      "official_url": "https://crsorgi.gov.in/",
+      "keywords": ["birth certificate", "death certificate", "birth", "death", "जन्म प्रमाण पत्र", "मृत्यु प्रमाण पत्र", "जन्म", "मृत्यु", "ಜನನ ಪ್ರಮಾಣಪತ್ರ", "ಮರಣ ಪ್ರಮಾಣಪತ್ರ", "ಜನನ", "ಮರಣ", "பிறப்புச் சான்றிதழ்", "இறப்புச் சான்றிதழ்", "பிறப்பு", "இறப்பு", "ஜனன சான்றிதழ்", "జనన ధృవపత్రం", "మరణ ధృవపత్రం", "జననం", "మరణం", "ജനന സർട്ടിഫിക്കറ്റ്", "മരണ സർട്ടിഫിക്കറ്റ്", "ജനനം", "മരണം"]
+    },
+    {
+      "id": "scholarships",
+      "icon": "graduation-cap",
+      "accent": "#f59e0b",
+      "order": 5,
+      "popular": true,
+      "official_name": "National Scholarship Portal, Ministry of Education",
+      "official_url": "https://scholarships.gov.in/",
+      "keywords": ["scholarship", "scholarships", "stipend", "छात्रवृत्ति", "वजीफा", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಸ್ಕಾಲರ್‌ಶಿಪ್", "கல்வி உதவித்தொகை", "ஸ்காலர்ஷிப்", "உதவித்தொகை", "స్కాలర్‌షిప్", "విద్యార్థి వేతనం", "വിദ്യാഭ്യാസ സഹായം", "സ്കോളർഷിപ്പ്", "സ്റ്റൈപ്പൻഡ്"]
+    },
+    {
+      "id": "pension",
+      "icon": "hand-coins",
+      "accent": "#ec4899",
+      "order": 6,
+      "popular": true,
+      "official_name": "National Social Assistance Programme (NSAP), Ministry of Rural Development",
+      "official_url": "https://nsap.gov.in/",
+      "keywords": ["pension", "old age pension", "widow pension", "पेंशन", "पेन्शन", "वृद्धावस्था पेंशन", "पिंಚಣಿ", "ವೃದ್ಧಾಪ್ಯ ವೇತನ", "ஓய்வூதியம்", "பென்ஷன்", "முதியோர் உதவித்தொகை", "పెన్షన్", "పింఛను", "వృద్ధాప్య పెన్షన్", "പെൻഷൻ", "വാർധക്യകാല പെൻഷൻ"]
+    },
+    {
+      "id": "ration-card",
+      "icon": "wheat",
+      "accent": "#84cc16",
+      "order": 7,
+      "popular": true,
+      "official_name": "Department of Food and Public Distribution",
+      "official_url": "https://nfsa.gov.in/",
+      "keywords": ["ration card", "ration", "राशन कार्ड", "राशन", "ಪಡಿತರ ಚೀಟಿ", "ಪಡಿತರ ಚೀಟಿ", "ಪಡಿತರ", "ರೇಷನ್ ಕಾರ್ಡ್", "ரேஷன் கார்டு", "ரேஷன் அட்டை", "ரேஷன்", "குடும்ப அட்டை", "రేషన్ కార్డు", "రేషన్", "బియ్యం కార్డు", "റേഷൻ കാർഡ്", "റേഷൻ", "ഭക്ഷ്യ കാർഡ്"]
+    },
+    {
+      "id": "welfare",
+      "icon": "heart-handshake",
+      "accent": "#a855f7",
+      "order": 8,
+      "popular": false,
+      "official_name": "myScheme — National Scheme Portal, Government of India",
+      "official_url": "https://www.myscheme.gov.in/",
+      "keywords": ["welfare", "welfare scheme", "welfare schemes", "subsidy", "कल्याण", "कल्याणकारी योजना", "सब्सिडी", "ಕಲ್ಯಾಣ", "ಕಲ್ಯಾಣ ಯೋಜನೆ", "ಸಬ್ಸಿಡಿ", "நலன்", "நலத்திட்டம்", "மானியம்", "సంక్షేమం", "సంక్షేమ పథకం", "సబ్సిడీ", "ക്ഷേമം", "ക്ഷേമ പദ്ധതി", "സബ്സിഡി"],
+      "generic_keywords": ["scheme", "schemes", "yojana", "योजना", "ಯೋಜನೆ", "திட்டம்", "పథకం", "പദ്ധതി"]
+    },
+    {
+      "id": "education",
+      "icon": "school",
+      "accent": "#06b6d4",
+      "order": 9,
+      "popular": false,
+      "official_name": "Ministry of Education, Government of India",
+      "official_url": "https://www.education.gov.in/",
+      "keywords": ["education", "school admission", "college admission", "school", "college", "university", "admission", "student", "शिक्षा", "स्कूल", "कॉलेज", "विश्वविद्यालय", "दाखिला", "छात्र", "ಶಿಕ್ಷಣ", "ಶಾಲೆ", "ಕಾಲೇಜು", "ವಿಶ್ವವಿದ್ಯಾಲಯ", "ಪ್ರವೇಶ", "ವಿದ್ಯಾರ್ಥಿ", "கல்வி", "பள்ளி", "கல்லூரி", "சேர்க்கை", "மாணவர்", "విద్య", "పాఠశాల", "కళాశాల", "విశ్వవిద్యాలయం", "ప్రవేశం", "విద్యార్థి", "വിദ്യാഭ്യാസം", "സ്കൂൾ", "കോളേജ്", "സർവകലാശാല", "പ്രവേശനം", "വിദ്യാർത്ഥി"]
+    },
+    {
+      "id": "healthcare",
+      "icon": "heart-pulse",
+      "accent": "#ef4444",
+      "order": 10,
+      "popular": false,
+      "official_name": "Ayushman Bharat PM-JAY / Ministry of Health and Family Welfare",
+      "official_url": "https://pmjay.gov.in/",
+      "keywords": ["health", "healthcare", "hospital", "ayushman", "pmjay", "pm-jay", "pmjay", "treatment", "medical", "doctor", "स्वास्थ्य", "अस्पताल", "आयुष्मान", "इलाज", "इलाज़", "डॉक्टर", "ಆರೋಗ್ಯ", "ಆಸ್ಪತ್ರೆ", "ಆಯುಷ್ಮಾನ್", "ಚಿಕಿತ್ಸೆ", "ವೈದ್ಯ", "சுகாதாரம்", "மருத்துவமனை", "ஆயுஷ்மான்", "மருத்துவம்", "சிகிச்சை", "மருத்துவர்", "ఆరోగ్యం", "ఆసుపత్రి", "ఆయుష్మాన్", "చికిత్స", "వైద్యం", "ആരോഗ്യം", "ആശുപത്രി", "ആയുഷ്മാൻ", "ചികിത്സ", "മെഡിക്കൽ"]
+    }
+  ],
+  "intents": {
+    "documents": {
+      "priority": 1,
+      "keywords": ["document", "documents", "documentation", "papers", "what to bring", "required documents", "proof", "कागज", "कागजात", "दस्तावेज", "दस्तावेज़", "ದಾಖಲೆ", "ದಾಖಲೆಗಳು", "ஆவணம்", "ஆவணங்கள்", "சான்றுகள்", "పత్రం", "పత్రాలు", "രേഖ", "രേഖകൾ"]
+    },
+    "eligibility": {
+      "priority": 2,
+      "keywords": ["eligible", "eligibility", "who can apply", "who is eligible", "who can get", "qualify", "qualification", "requirements", "पात्रता", "योग्य", "पात्र", "कौन आवेदन", "ಅರ್ಹತೆ", "ಅರ್ಹ", "ಯಾರು", "தகுதி", "அருகதை", "தகுதியானவர்கள்", "అర్హత", "అర్హులు", "അർഹത", "യോഗ്യത", "അർഹരായ"]
+    },
+    "process": {
+      "priority": 3,
+      "keywords": ["how to apply", "apply", "applying", "application", "process", "procedure", "register", "registration", "step by step", "steps", "online", "आवेदन", "प्रक्रिया", "कैसे करें", "कैसे आवेदन", "अर्जी", "ಅರ್ಜಿ", "ಪ್ರಕ್ರಿಯೆ", "ಹೇಗೆ", "ಸಲ್ಲಿಸುವ", "விண்ணப்ப", "செயல்முறை", "எப்படி", "தாக்கல்", "దరఖాస్తు", "ప్రక్రియ", "ఎలా", "സമർപ്പിക്ക", "അപേക്ഷ", "നടപടിക്രമം", "എങ്ങനെ", "അപേക്ഷിക്കാം"]
+    },
+    "link": {
+      "priority": 4,
+      "keywords": ["website", "portal", "link", "official site", "official website", "url", "वेबसाइट", "पोर्टल", "लिंक", "वेबसाइट लिंक", "ವೆಬ್‌ಸೈಟ್", "ವೆಬ್ಸೈಟ್", "ಪೋರ್ಟಲ್", "ಲಿಂಕ್", "இணையதளம்", "இணையதள", "தளம்", "இணைப்பு", "వెబ్‌సైట్", "వెబ్సైట్", "పోర్టల్", "లింక్", "വെബ്സൈറ്റ്", "പോർട്ടൽ", "ലിങ്ക്"]
+    },
+    "overview": {
+      "priority": 5,
+      "keywords": ["what is", "about", "details", "information", "tell me", "explain", "overview", "क्या है", "जानकारी", "बारे में", "ಬಗ್ಗೆ", "ಮಾಹಿತಿ", "ಏನು", "என்றால்", "தகவல்", "பற்றி", "గురించి", "సమాచారం", "అంటే", "എന്താണ്", "വിവരങ്ങൾ", "കുറിച്ച്"]
+    }
+  },
+  "general_intents": {
+    "greeting": ["hello", "hi", "hey", "namaste", "namaskar", "good morning", "good evening", "नमस्ते", "नमस्कार", "नमस्ते जी", "ನಮಸ್ಕಾರ", "ನಮಸ್ಕಾರಗಳು", "வணக்கம்", "நமஸ்காரம்", "నమస్తే", "నమస్కారం", "നമസ്കാരം"],
+    "capabilities": ["what can you do", "how can you help", "what services", "which services", "list services", "help me", "what do you know", "your features", "क्या कर सकते", "क्या-क्या", "कौन सी सेवाएं", "मदद कर", "ಸಹಾಯ ಮಾಡಿ", "ಏನು ಮಾಡಬಹುದು", "ಯಾವ ಸೇವೆಗಳು", "என்ன செய்ய", "உதவி", "என்ன சேவைகள்", "సహాయం", "ఏమి చేయగలరు", "ఏ సేవలు", "സഹായം", "എന്ത് ചെയ്യാം", "ഏത് സേവനങ്ങൾ"],
+    "thanks": ["thank", "thanks", "thank you", "dhanyavad", "धन्यवाद", "ಶುಕ್ರಿಯಾ", "ಧನ್ಯವಾದ", "நன்றி", "ధన్యవాదాలు", "നന്ദി"],
+    "privacy": ["privacy", "is my data safe", "share my aadhaar", "sensitive information", "गोपनीयता", "डेटा सुरक्षित", "ಸುರಕ್ಷತೆ", "ಗೌಪ್ಯತೆ", "தனியுரிமை", "பாதுகாப்பு", "గోప్యత", "భద్రత", "സ്വകാര്യത", "സുരക്ഷ"],
+    "language": ["which language", "change language", "other language", "भाषा", "भाषा बदल", "ಭಾಷೆ", "மொழி", "భాష", "ഭാഷ"],
+    "not_apply": ["apply for me", "can you apply", "submit my", "make payment", "pay for me", "आवेदन कर दो", "जमा कर दो", "मेरी तरफ से", "ನನ್ನ ಪರವಾಗಿ", "அளிக்க முடியுமா", "దరఖాస్తు చేయండి", "അപേക്ഷ നൽകാമോ", "അപേക്ഷ സമർപ്പിക്കാമോ"]
+  }
+}

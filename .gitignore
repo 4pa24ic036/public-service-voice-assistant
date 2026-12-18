@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Environment & local data
+.env
+database/*.db
+database/*.db-wal
+database/*.db-shm
+
+# Downloaded offline speech-to-text models (faster-whisper cache)
+backend/models/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

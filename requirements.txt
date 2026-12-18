@@ -1,0 +1,10 @@
+Flask>=3.0,<4.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+# Speech-to-text for voice input (POST /api/speech/transcribe):
+# - SpeechRecognition: primary online Google recognizer, no API key needed
+# - faster-whisper: optional offline fallback (model is cached in backend/models)
+SpeechRecognition>=3.18,<4.0
+faster-whisper>=1.2,<2.0
+numpy>=1.26
+pytest>=8.0,<9.0

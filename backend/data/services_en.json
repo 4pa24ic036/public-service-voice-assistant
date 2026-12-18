@@ -1,0 +1,295 @@
+{
+  "language": "en",
+  "labels": {
+    "overview": "Overview",
+    "eligibility": "Who is eligible",
+    "documents": "Documents required",
+    "process": "How to apply",
+    "link": "Official website",
+    "official_source": "Official source",
+    "fallback": "I'm not fully sure I understood that question, so I don't want to guess. I can give verified information on these public services:",
+    "can_ask": "You can ask about eligibility, required documents, application steps or the official website. For example: \"What documents are required for a PAN card?\"",
+    "not_apply": "I can only share information and guide you. I cannot submit applications, make payments or access your personal records on your behalf."
+  },
+  "question_templates": {
+    "overview": "What is {name}?",
+    "eligibility": "Who is eligible for {name}?",
+    "documents": "What documents are required for {name}?",
+    "process": "How do I apply for {name}?",
+    "link": "What is the official website for {name}?"
+  },
+  "general_faqs": [
+    {
+      "intent": "greeting",
+      "question": "Hello",
+      "answer": "Namaste! I am Sahayak, your multilingual public service guide. I can help you understand Aadhaar, PAN, passports, certificates, scholarships, pensions, ration cards, welfare schemes, education and healthcare. What would you like to know?"
+    },
+    {
+      "intent": "capabilities",
+      "question": "What can you do?",
+      "answer": "I can explain 10 groups of public services: Aadhaar, PAN card, passport, birth and death certificates, government scholarships, pension schemes, ration card, welfare schemes, education services and healthcare services. For each one, ask me about eligibility, required documents, how to apply or the official website. You can type or speak in any of six languages."
+    },
+    {
+      "intent": "thanks",
+      "question": "Thank you",
+      "answer": "You're welcome! I'm glad I could help. Is there anything else you would like to know about public services?"
+    },
+    {
+      "intent": "privacy",
+      "question": "Is my data safe?",
+      "answer": "I provide information only and never ask for your Aadhaar number, PAN, OTP, bank details, passwords or other sensitive personal information. Please do not share such details in the chat. Always use official government portals for applications."
+    },
+    {
+      "intent": "language",
+      "question": "Which languages do you support?",
+      "answer": "I can help you in English, Hindi, Kannada, Tamil, Telugu and Malayalam. Choose your preferred language from the language selector, and I will answer in that language through text and voice."
+    },
+    {
+      "intent": "not_apply",
+      "question": "Can you apply for me?",
+      "answer": "I can only share information and guide you. I cannot submit applications, make payments or access your personal records on your behalf. Applications must be submitted on official government portals or at the designated office."
+    }
+  ],
+  "services": {
+    "aadhaar": {
+      "name": "Aadhaar Services",
+      "tagline": "Your 12-digit digital identity — from enrolment to updates.",
+      "summary": "Aadhaar is a 12-digit unique identity number issued by UIDAI after free biometric enrolment. It is used to prove identity and access subsidies, banking and many government services.",
+      "eligibility": [
+        "Any resident of India, including infants and children, can enrol for Aadhaar.",
+        "Children must update their biometrics at age 5 and again at age 15.",
+        "NRIs with a valid Indian passport may also be eligible under UIDAI rules."
+      ],
+      "documents": [
+        "Proof of identity (passport, PAN, voter ID, driving licence or similar)",
+        "Proof of address (bank passbook, electricity bill, rent agreement or similar)",
+        "Proof of date of birth (birth certificate, school certificate or similar)",
+        "For updates: existing Aadhaar and supporting proof for the field being changed"
+      ],
+      "steps": [
+        "Locate an authorised Aadhaar Enrolment Centre or update centre.",
+        "Book a slot on the UIDAI portal if required and visit with original documents.",
+        "Complete biometric capture and collect the acknowledgement slip with your Aadhaar Number or Update Request Number.",
+        "Download the e-Aadhaar or check the update status on the UIDAI website."
+      ],
+      "helpline": "1947 (UIDAI helpline)",
+      "note": "Never share your Aadhaar OTP or biometrics with unauthorised agents. A masked Aadhaar can be used in many places."
+    },
+    "pan": {
+      "name": "PAN Card Information",
+      "tagline": "Your Permanent Account Number for tax and finance.",
+      "summary": "PAN is a 10-character Permanent Account Number issued by the Income Tax Department through Protean (NSDL) or UTIITSL. It is essential for filing income-tax returns, banking and many financial transactions.",
+      "eligibility": [
+        "Any Indian citizen, including minors, can apply for PAN through a parent or guardian.",
+        "Companies, firms, trusts and other entities can apply for a PAN in their own name.",
+        "NRIs and foreign citizens may apply when required under tax rules. One person cannot hold more than one PAN."
+      ],
+      "documents": [
+        "Proof of identity (Aadhaar, passport, voter ID or driving licence)",
+        "Proof of address (Aadhaar, bank statement, utility bill or rent agreement)",
+        "Proof of date of birth (birth certificate, matriculation certificate or similar)",
+        "Recent photograph and signature; for online applications, Aadhaar e-KYC or e-Sign as applicable"
+      ],
+      "steps": [
+        "Fill the online PAN application form (Form 49A for Indian citizens) on the Protean or UTIITSL portal.",
+        "Upload supporting documents and pay the prescribed fee.",
+        "Authenticate using Aadhaar e-KYC or e-Sign, or send the signed acknowledgement and documents by post.",
+        "Track the application and download the e-PAN once it is allotted."
+      ],
+      "helpline": "Protean: 020-27218080 / 020-27218081; UTIITSL: 033-40556060",
+      "note": "PAN is issued by the Income Tax Department. Use only official portals and never share OTPs."
+    },
+    "passport": {
+      "name": "Passport Services",
+      "tagline": "Apply, renew and track your Indian passport online.",
+      "summary": "The Passport Seva programme lets eligible citizens apply for a fresh passport, reissue or renewal, and related services such as police clearance certificates through the Ministry of External Affairs.",
+      "eligibility": [
+        "Indian citizens can apply for a fresh passport or reissue of an expiring or expired passport.",
+        "Applicants must provide correct identity, address and date-of-birth documents.",
+        "Police verification and, where applicable, a visit to a Passport Seva Kendra are required."
+      ],
+      "documents": [
+        "Proof of identity and address (Aadhaar, voter ID, electricity bill, bank statement, etc.)",
+        "Proof of date of birth (birth certificate, PAN, matriculation certificate or similar)",
+        "Existing passport for reissue; self-declaration or affidavit for name or address changes if needed",
+        "Recent passport-size photographs as per the official specification"
+      ],
+      "steps": [
+        "Register and fill the application form on the Passport Seva website.",
+        "Pay the fee online and book an appointment at a Passport Seva Kendra or camp.",
+        "Visit with original documents for verification and biometric capture.",
+        "Track your application online and complete police verification when contacted."
+      ],
+      "helpline": "National Call Centre: 1800-267-4000",
+      "note": "Use only the official Passport Seva portal and authorised centres. Be cautious of agents promising faster processing."
+    },
+    "civil-registration": {
+      "name": "Birth & Death Certificates",
+      "tagline": "Register births and deaths and obtain official certificates.",
+      "summary": "A birth or death certificate is an official record of a vital event registered under the Registration of Births and Deaths Act. It is needed for school admission, inheritance, insurance and many government benefits.",
+      "eligibility": [
+        "Birth registration should be done for every child born in India, normally within 21 days.",
+        "Death registration should be done for every death, normally within 21 days.",
+        "Delayed registration is possible with the permission of the competent registrar, subject to state rules."
+      ],
+      "documents": [
+        "Hospital discharge summary or birth/death report from the institution",
+        "Proof of identity and address of parents or informant (Aadhaar, voter ID, etc.)",
+        "Proof of date and place of birth or death and parents' details",
+        "For delayed registration: affidavit, non-availability certificate or authority order as required"
+      ],
+      "steps": [
+        "Check whether the hospital or local registrar has recorded the event.",
+        "Apply at the local municipal corporation, panchayat or notified registration centre, or through your state's CRS portal.",
+        "Pay the applicable fee, if any, and keep the acknowledgement.",
+        "Collect or download the digitally signed certificate and verify all details carefully."
+      ],
+      "helpline": "Local Municipal Corporation or Panchayat registrar; CRS portal: crsorgi.gov.in",
+      "note": "Rules, fees and portals differ by state. Use your state government's official registration portal where available."
+    },
+    "scholarships": {
+      "name": "Government Scholarships",
+      "tagline": "Financial support to help students continue their education.",
+      "summary": "Central and state governments offer scholarships for school, college and professional courses based on merit, family income, category and other criteria. The National Scholarship Portal (NSP) is the main gateway for central schemes.",
+      "eligibility": [
+        "Must be an Indian student enrolled in a recognised institution or course.",
+        "Family income, category, marks and age limits vary by scheme.",
+        "Some scholarships are only for SC/ST/OBC, minorities, girls, students with disabilities or students from a particular state."
+      ],
+      "documents": [
+        "Aadhaar and student identity details",
+        "Income certificate of parents or guardian",
+        "Caste or category certificate, if applicable",
+        "Previous class marksheet, bonafide certificate and bank account details in the student's own name"
+      ],
+      "steps": [
+        "Create an account on the National Scholarship Portal or your state scholarship portal.",
+        "Choose the scheme you are eligible for and complete the application.",
+        "Upload documents and submit before the deadline; note the application ID.",
+        "Track verification by the institute and state or department, and complete re-verification if asked."
+      ],
+      "helpline": "NSP Helpdesk: 0120-6619540; helpdesk@nsp.gov.in",
+      "note": "Never pay an agent for a scholarship application. Deadlines and eligibility differ by scheme."
+    },
+    "pension": {
+      "name": "Pension Schemes",
+      "tagline": "Monthly income support for older persons and vulnerable families.",
+      "summary": "Government pension schemes provide monthly financial support to eligible older persons, widows and persons with disabilities, while EPFO and other funds handle retirement pensions for workers. Key social security schemes include the National Social Assistance Programme (NSAP).",
+      "eligibility": [
+        "Old Age Pension (IGNOAPS): generally 60 years or above and below the official poverty line, as per state rules.",
+        "Widow Pension (IGNWPS): widows aged 18–79 years, subject to eligibility conditions.",
+        "Disability Pension (IGNDPS): persons with disabilities aged 18–79 years meeting the disability and income criteria."
+      ],
+      "documents": [
+        "Aadhaar and age proof (birth certificate, voter ID or school certificate)",
+        "Proof of address and residency",
+        "Bank or post office account details in the applicant's name",
+        "Income certificate, widowhood certificate or disability certificate (UDID), as applicable"
+      ],
+      "steps": [
+        "Check eligibility and your state's pension amount on the NSAP or state social welfare portal.",
+        "Apply through the Block Development Office, Tehsil, Municipal office or the state online portal.",
+        "Submit the application with documents and bank details.",
+        "Track sanction and report the death of a beneficiary promptly so that payments stop."
+      ],
+      "helpline": "State social welfare helpline; EPFO: 14470 (for EPF pension queries)",
+      "note": "Sanction and disbursement are handled by state governments. Never pay cash to an official or agent for pension approval."
+    },
+    "ration-card": {
+      "name": "Ration Card Services",
+      "tagline": "Apply, update and use your household ration card.",
+      "summary": "A ration card identifies a household for subsidised food grain under the National Food Security Act. It is issued by the state government and is also widely accepted as a family and address proof.",
+      "eligibility": [
+        "A family residing in the state can apply for a ration card under the applicable state scheme.",
+        "Applicants should not already hold a ration card from another place; duplicate cards are not allowed.",
+        "Eligibility for Antyodaya (AAY) or Priority Household (PHH) categories depends on state criteria."
+      ],
+      "documents": [
+        "Aadhaar and identity or address proof of the head of the family and members",
+        "Proof of address (electricity bill, rent agreement, etc.)",
+        "Passport-size photographs of members and bank account details for DBT, where applicable",
+        "Existing ration card and surrender or deletion certificate if shifting from another location"
+      ],
+      "steps": [
+        "Apply through your state's Public Distribution System (PDS) portal or the local Food and Civil Supplies office.",
+        "Fill in family and member details, upload documents and submit.",
+        "Complete e-KYC and verification by the designated office.",
+        "Collect the ration card or download the digital card and link it for One Nation One Ration Card portability."
+      ],
+      "helpline": "State PDS or Food helpline; National Consumer Helpline: 1915",
+      "note": "Keep your Aadhaar-linked mobile number updated. Ration card formats and portals are state-specific."
+    },
+    "welfare": {
+      "name": "Government Welfare Schemes",
+      "tagline": "Find the right central and state schemes for your family.",
+      "summary": "Central and state governments run welfare schemes covering housing, cooking gas, health insurance, livelihood, social security and more. The myScheme national portal helps citizens discover schemes they may be eligible for.",
+      "eligibility": [
+        "Eligibility depends on the specific scheme: age, income, category, occupation, residence and family status.",
+        "Some schemes target women, farmers, workers, students, persons with disabilities or economically weaker households.",
+        "Use the myScheme eligibility checker or your state welfare portal to shortlist schemes."
+      ],
+      "documents": [
+        "Aadhaar and identity proof of applicants and family members",
+        "Income and caste or category certificates, where applicable",
+        "Bank account details linked to Aadhaar for Direct Benefit Transfer (DBT)",
+        "Scheme-specific documents such as ration card, land records, disability certificate or employment proof"
+      ],
+      "steps": [
+        "Identify schemes you may qualify for using myScheme or your state welfare portal.",
+        "Read the eligibility, benefits and documents carefully on the official scheme page.",
+        "Apply through the official portal, Common Service Centre or designated local office.",
+        "Save the application or reference number and track status; use grievance channels if delayed."
+      ],
+      "helpline": "myScheme support: 1800-11-1555, or the helpline listed for the specific scheme",
+      "note": "Scheme rules, benefits and deadlines change. Confirm details only on official government websites."
+    },
+    "education": {
+      "name": "Education Services",
+      "tagline": "From school admission to higher education and digital learning.",
+      "summary": "Government education services include school admission drives, mid-day meals, free textbooks, RTE admissions, scholarships, digital learning platforms and support for higher education. State education departments and central portals publish the latest notifications.",
+      "eligibility": [
+        "School admission: children in the age group notified for each class under the Right to Education Act, 2009.",
+        "Higher education: eligibility is set by the university or college through recognised boards and entrance exams.",
+        "Digital learning platforms are generally open to all learners, teachers and parents."
+      ],
+      "documents": [
+        "Birth certificate and Aadhaar of the student",
+        "Transfer Certificate (TC), previous marksheet and school records",
+        "Caste, income or disability certificate if applying under a reserved category or scheme",
+        "Passport-size photographs and identity and address proof of parents or guardian"
+      ],
+      "steps": [
+        "Check your state education department's admission notification or the institution's official website.",
+        "Fill the online or offline admission form within the notified dates.",
+        "Submit documents for verification and complete fee or admission formalities if applicable.",
+        "For digital learning, register on official platforms such as DIKSHA, SWAYAM or your state education portal."
+      ],
+      "helpline": "State education department helpline; DIKSHA support through the official portal",
+      "note": "Admission schedules and fees are announced by the concerned school, college or state department."
+    },
+    "healthcare": {
+      "name": "Healthcare Services",
+      "tagline": "Access health insurance, hospitals and trusted health information.",
+      "summary": "Public healthcare services include primary health centres, government hospitals, national health programmes and the Ayushman Bharat PM-JAY health cover for eligible families. Digital health records are supported through ABHA under the Ayushman Bharat Digital Mission.",
+      "eligibility": [
+        "PM-JAY: families covered under SECC or state deprivation criteria, and senior citizens aged 70 and above as notified.",
+        "Government hospitals and health centres generally provide outpatient and maternal and child health services to all.",
+        "An ABHA (Ayushman Bharat Health Account) can be created by any Indian resident using Aadhaar or a mobile number."
+      ],
+      "documents": [
+        "Aadhaar or other government photo ID",
+        "Ration card or PM-JAY Ayushman card / family eligibility record",
+        "Previous medical reports, prescriptions and discharge summaries",
+        "ABHA number or address if available, and a mobile number for registration"
+      ],
+      "steps": [
+        "For emergencies, call 108 for an ambulance or go to the nearest government hospital.",
+        "Check PM-JAY eligibility and find an empanelled hospital on the official PM-JAY portal or call 14555.",
+        "Carry identity and eligibility documents for cashless treatment under the scheme.",
+        "Create an ABHA account to link and access your digital health records."
+      ],
+      "helpline": "PM-JAY: 14555; Health Helpline: 104; Emergency ambulance: 108",
+      "note": "This assistant gives general information only and is not a medical diagnosis. In an emergency, contact a doctor or call 108 immediately."
+    }
+  }
+}
